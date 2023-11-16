@@ -12,6 +12,9 @@ A pesar de que este método destaca por su simplicidad y eficacia, su rendimient
 
 ![image](https://github.com/AlexJavierQ/Taller_Consulta_P_F_R/assets/116389713/a818da50-d8cf-4f5d-aa93-1189b9bc7a85)
 
+***
+
+
 ##  Realizar 
 
 1. Crear una función con nombre (integracion) que use el método de Simpson para
@@ -22,6 +25,9 @@ siguiente:
 
 > El tipo de dato que debería devolver la función integrar es Double, ya que se espera que devuelva el valor aproximado de la integral de la función 
 f(x) en el intervalo dado.
+
+***
+
 
 > ### b. ¿Cuáles son los parámetros que recibe la función?
 > Necesitaremos 3 parámetros principales para realizar el cálculo de cualquier integral y son:
@@ -41,6 +47,8 @@ val b = 5
 def f(x: Double): Double = -x * x + 8 * x - 12
 
 ```
+
+
 
 ***
 
