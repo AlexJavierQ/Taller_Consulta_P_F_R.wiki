@@ -82,7 +82,7 @@ margenError(7.33, integrar(a,b,f))  // Margen de Error: 0.0033333333333329662
 
 ***
 
-2. 
+### 2. 
 ![image](https://github.com/AlexJavierQ/Taller_Consulta_P_F_R/assets/116389713/fc03783d-a00d-4475-aab0-cbeaee81ddee)
 ```Scala
 val a = 0
@@ -96,7 +96,7 @@ def integrar(a: Double, b: Double, f: Double => Double): Double =
 integrar(a,b,f)  // Resultado: 8.0
 ```
 
-## Margen de Error:
+# Margen de Error:
 ```Scala
 def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(valorEsperado-valorObtenido)
 margenError(8, integrar(a,b,f))  // Margen de Error: 0.0
@@ -104,7 +104,7 @@ margenError(8, integrar(a,b,f))  // Margen de Error: 0.0
 
 ***
 
-3. 
+### 3. 
 ![image](https://github.com/AlexJavierQ/Taller_Consulta_P_F_R/assets/116389713/b31a4695-bfe9-457c-b11d-52b59e4ce47e)
 
 ```Scala
@@ -119,7 +119,7 @@ def integrar(a: Double, b: Double, f: Double => Double): Double =
 integrar(a,b,f)  // Resultado: 4.666666666666667
 ```
 
-## Margen de Error:
+#Margen de Error:
 ```Scala
 def margenError(valorEsperado: Double,valorObtenido :Double): Double = 
 Math.abs(valorEsperado-valorObtenido)
@@ -128,7 +128,7 @@ margenError(3.333, integrar(a,b,f))  //Margen de Error: 1.3336666666666668
 
 ***
 
-4. 
+### 4. 
 ![image](https://github.com/AlexJavierQ/Taller_Consulta_P_F_R/assets/116389713/6e71ffd2-cbd6-4bda-b425-2d075545b41b)
 
 ```Scala
@@ -143,14 +143,14 @@ def integrar(a: Double, b: Double, f: Double => Double): Double =
 integrar(a,b,f)  // Resultado: 1.099999....
 ```
 
-## Margen de Error:
+# Margen de Error:
 ```Scala
 def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(valorEsperado-valorObtenido)
 margenError(1.09861, integrar(a,b,f))  //Margen de Error: 0.0013899999999997803
 ```
 ***
 
-5. 
+### 5. 
 ![image](https://github.com/AlexJavierQ/Taller_Consulta_P_F_R/assets/116389713/8b7eac76-1d97-4fa4-815a-f6e89ffe8cf2)
 
 ```Scala
@@ -165,14 +165,14 @@ def integrar(a: Double, b: Double, f: Double => Double): Double =
 integrar(a,b,f)  // Resultado: 1.7188604774611995
 ```
 
-## Margen de Error:
+# Margen de Error:
 ```Scala
 def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(valorEsperado-valorObtenido)
 margenError(1.71828, integrar(a,b,f)) 
 ```
 ***
 
-6. 
+### 6. 
 ![image](https://github.com/AlexJavierQ/Taller_Consulta_P_F_R/assets/116389713/824087d3-20e5-49a6-84c4-4fb77b369203)
 
 ```Scala
@@ -187,14 +187,14 @@ def integrar(a: Double, b: Double, f: Double => Double): Double =
 integrar(a,b,f)  // Resultado: 0.8288488508162422
 ```
 
-## Margen de Error:
+# Margen de Error:
 ```Scala
 def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(valorEsperado-valorObtenido)
 margenError(0.828427, integar(a,b,f))  
 ```
 ***
 
-7. 
+### 7. 
 ![image](https://github.com/AlexJavierQ/Taller_Consulta_P_F_R/assets/116389713/9d92fbbe-e6f5-4e15-a67e-4fcc398d5e7b)
 ```Scala
 val a = 0
@@ -208,14 +208,14 @@ def integrar(a: Double, b: Double, f: Double => Double): Double = {
 integrar(a,b,f)   // Retorna: 0.78333...
 ```
 
-## Margen de Error:
+#Margen de Error:
 ```Scala
 def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(valorEsperado-valorObtenido)
 margenError(0.785398, integrar(a,b,f))  // Margen de Error: 0.0020646666666667146
 ```
 ***
 
-3. Calcula el error que se presenta en cada aproximación. El error es igual al valor
+## 3. Calcula el error que se presenta en cada aproximación. El error es igual al valor
 absoluto de la resta entre el valor esperado y el valor obtenido, así:
 
 ![image](https://github.com/AlexJavierQ/Taller_Consulta_P_F_R/assets/116389713/dce020f3-2a29-414d-a53b-bb895d054497)
