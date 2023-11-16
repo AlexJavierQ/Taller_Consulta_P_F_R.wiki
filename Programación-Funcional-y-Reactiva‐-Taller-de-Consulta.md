@@ -11,6 +11,8 @@ El método Simpson se utiliza para aproximar el valor de una integral definida, 
 A pesar de que este método destaca por su simplicidad y eficacia, su rendimiento puede verse afectado por la naturaleza de la función y puede no ser la elección óptima en todos los casos.
 
 ![image](https://github.com/AlexJavierQ/Taller_Consulta_P_F_R/assets/116389713/a818da50-d8cf-4f5d-aa93-1189b9bc7a85)
+![image](https://github.com/AlexJavierQ/Taller_Consulta_P_F_R/assets/116389713/1fcdd26d-230c-4340-b363-c7ba5a8c70ec)
+
 
 ***
 
